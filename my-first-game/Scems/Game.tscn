@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cvtykvys2uvmt"]
+
+[ext_resource type="Texture2D" uid="uid://c0fog04rlkryt" path="res://AssetBundle/Sprites/ForestBackground.png" id="1_khn0x"]
+[ext_resource type="PackedScene" uid="uid://cceplnytemjhk" path="res://Player/player.tscn" id="2_lm8c7"]
+
+[node name="Node2D" type="Node2D" unique_id=1929428345]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1590771129]
+position = Vector2(-121, 0)
+texture = ExtResource("1_khn0x")
+metadata/_edit_lock_ = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1190389901]
+position = Vector2(120, 0)
+texture = ExtResource("1_khn0x")
+metadata/_edit_lock_ = true
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1335329949]
+zoom = Vector2(2.16, 2.16)
+metadata/_edit_lock_ = true
+
+[node name="Player" parent="Camera2D" unique_id=652331008 instance=ExtResource("2_lm8c7")]
